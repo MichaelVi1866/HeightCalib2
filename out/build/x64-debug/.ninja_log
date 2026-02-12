@@ -1,0 +1,9 @@
+# ninja log v6
+9	291	7925826732281104	HeightCalib2/HeightCalib2_autogen/timestamp	6aa9e4ae7229a328
+9	291	7925826732281104	HeightCalib2/HeightCalib2_autogen/mocs_compilation.cpp	6aa9e4ae7229a328
+9	291	7925826732281104	D:/repos_cpp/HeightCalib2/out/build/x64-debug/HeightCalib2/HeightCalib2_autogen/timestamp	6aa9e4ae7229a328
+9	291	7925826732281104	D:/repos_cpp/HeightCalib2/out/build/x64-debug/HeightCalib2/HeightCalib2_autogen/mocs_compilation.cpp	6aa9e4ae7229a328
+296	2447	7925826732749736	HeightCalib2/CMakeFiles/HeightCalib2.dir/main.cpp.obj	8d136fae38b74aae
+294	2454	7925826732593528	HeightCalib2/CMakeFiles/HeightCalib2.dir/HeightCalib2_autogen/mocs_compilation.cpp.obj	a723d36090e4cb03
+297	2459	7925826732749736	HeightCalib2/CMakeFiles/HeightCalib2.dir/MainWindow.cpp.obj	a1df88c51d9f4c9f
+2460	3278	7925826754316389	HeightCalib2/HeightCalib2.exe	305abc851e3f4680

@@ -1,0 +1,31 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"HeightCalib2/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "HeightCalib2_autogen_timestamp_deps::@03513147d0020cf0c9a2",
+	"isGeneratorProvided" : true,
+	"name" : "HeightCalib2_autogen_timestamp_deps",
+	"paths" : 
+	{
+		"build" : "HeightCalib2",
+		"source" : "HeightCalib2"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

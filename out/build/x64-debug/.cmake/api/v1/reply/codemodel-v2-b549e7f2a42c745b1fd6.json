@@ -1,0 +1,94 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "HeightCalib2",
+					"jsonFile" : "directory-HeightCalib2-Debug-54a80b10f5e3dbb2371b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "HeightCalib2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "HeightCalib2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "HeightCalib2::@03513147d0020cf0c9a2",
+					"jsonFile" : "target-HeightCalib2-Debug-5f669bcc5f83f1bd4768.json",
+					"name" : "HeightCalib2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "HeightCalib2_autogen::@03513147d0020cf0c9a2",
+					"jsonFile" : "target-HeightCalib2_autogen-Debug-7b51bb01cfb05f14cd74.json",
+					"name" : "HeightCalib2_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "HeightCalib2_autogen_timestamp_deps::@03513147d0020cf0c9a2",
+					"jsonFile" : "target-HeightCalib2_autogen_timestamp_deps-Debug-c9e01000a360360d628a.json",
+					"name" : "HeightCalib2_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/repos_cpp/HeightCalib2/out/build/x64-debug",
+		"source" : "D:/repos_cpp/HeightCalib2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
